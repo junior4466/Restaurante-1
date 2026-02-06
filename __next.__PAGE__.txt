@@ -1,0 +1,12 @@
+1:"$Sreact.fragment"
+2:I[39889,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"Header"]
+3:I[13713,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"HeroSection"]
+4:I[11056,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"FeaturedSection"]
+5:I[95060,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"AboutSection"]
+6:I[48367,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"TestimonialsSection"]
+7:I[63450,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"CTASection"]
+8:I[1348,["/_next/static/chunks/d71a0dfbf23db883.js","/_next/static/chunks/5f76e4d47c2e1bfa.js","/_next/static/chunks/18dfe625caf47ba4.js"],"Footer"]
+9:I[1577,["/_next/static/chunks/c441e4a34cacfc19.js","/_next/static/chunks/a02a76187c5a27b4.js"],"OutletBoundary"]
+a:"$Sreact.suspense"
+0:{"buildId":"PoWHfjCKe1zhSUYc8jUwa","rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen","children":[["$","$L2",null,{}],["$","$L3",null,{}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/5f76e4d47c2e1bfa.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/18dfe625caf47ba4.js","async":true}]],["$","$L9",null,{"children":["$","$a",null,{"name":"Next.MetadataOutlet","children":"$@b"}]}]]}],"loading":null,"isPartial":false}
+b:null
